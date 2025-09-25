@@ -1,345 +1,245 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Rokom Perme - CV</title>
-<style>
-  /* Reset & base */
-  * {
-    box-sizing: border-box;
-  }
-  body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.6;
-    margin: 0;
-    background: #f0f4f8;
-    color: #333;
-  }
-  a {
-    color: #1e90ff;
-    text-decoration: none;
-  }
-  a:hover {
-    text-decoration: underline;
-  }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rokom Perme - CV</title>
 
-  /* Container */
-  .container {
-    max-width: 900px;
-    margin: 20px auto 50px;
-    background: #fff;
-    padding: 30px 40px;
-    box-shadow: 0 0 15px rgba(0,0,0,0.1);
-    border-radius: 10px;
-  }
+  <!-- Font Awesome for icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
 
-  /* Header */
-  header {
-    text-align: center;
-    border-bottom: 3px solid #1e90ff;
-    padding-bottom: 15px;
-    margin-bottom: 30px;
-  }
-  header h1 {
-    font-size: 2.8rem;
-    margin-bottom: 6px;
-    color: #1e90ff;
-  }
-  header p {
-    font-size: 1.1rem;
-    font-weight: 600;
-    color: #555;
-  }
-
-  /* Section titles */
-  h2 {
-    color: #1e90ff;
-    border-bottom: 2px solid #1e90ff;
-    padding-bottom: 6px;
-    margin-top: 40px;
-    margin-bottom: 18px;
-    font-weight: 700;
-  }
-
-  /* Contact info */
-  .contact-info {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-    font-size: 0.95rem;
-    margin-top: 10px;
-  }
-  .contact-info span {
-    background: #1e90ff;
-    color: white;
-    padding: 6px 12px;
-    border-radius: 20px;
-    font-weight: 600;
-  }
-
-  /* Flex layout for education & skills */
-  .flex-row {
-    display: flex;
-    gap: 30px;
-    flex-wrap: wrap;
-  }
-  .flex-col {
-    flex: 1 1 300px;
-    min-width: 280px;
-  }
-
-  /* Education & experience item */
-  .item {
-    margin-bottom: 20px;
-  }
-  .item h3 {
-    margin-bottom: 4px;
-    color: #0b61d1;
-  }
-  .item span.duration {
-    font-style: italic;
-    font-size: 0.9rem;
-    color: #666;
-  }
-  .item p, .item ul {
-    margin: 6px 0 0 10px;
-  }
-  .item ul {
-    list-style: disc inside;
-  }
-
-  /* Skills */
-  .skills-list {
-    list-style: none;
-    padding-left: 0;
-  }
-  .skills-list li {
-    background: #d9eaff;
-    margin-bottom: 10px;
-    padding: 8px 12px;
-    border-radius: 6px;
-    font-weight: 600;
-    color: #1a73e8;
-    max-width: fit-content;
-  }
-
-  /* Languages */
-  .languages {
-    margin-top: 10px;
-  }
-  .languages span {
-    display: inline-block;
-    background: #c9f0ff;
-    color: #05668d;
-    padding: 6px 12px;
-    border-radius: 20px;
-    font-weight: 600;
-    margin-right: 10px;
-    margin-bottom: 6px;
-  }
-
-  /* Publications */
-  .publication {
-    margin-bottom: 18px;
-  }
-  .publication a {
-    font-weight: 600;
-  }
-
-  /* Footer - referees */
-  footer {
-    margin-top: 40px;
-    padding-top: 30px;
-    border-top: 3px solid #1e90ff;
-  }
-  footer h2 {
-    margin-bottom: 20px;
-  }
-  .referee {
-    margin-bottom: 20px;
-  }
-  .referee strong {
-    color: #0b61d1;
-  }
-  .referee a {
-    font-size: 0.95rem;
-  }
-
-  /* Responsive adjustments */
-  @media (max-width: 600px) {
-    .flex-row {
-      flex-direction: column;
+  <style>
+    /* General page styling */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f7fa;
+      color: #222;
+      margin: 0;
+      padding: 20px;
+      line-height: 1.6;
     }
-  }
-</style>
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 30px 40px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 5px;
+      color: #0d47a1;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #555;
+    }
+
+    /* Contact info styling */
+    .contact-info {
+      background: #e3f2fd;
+      padding: 18px 25px;
+      border-radius: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+      color: #0d47a1;
+      box-shadow: 0 2px 6px rgba(13, 71, 161, 0.15);
+    }
+
+    .contact-info span {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1 1 240px;
+    }
+
+    .contact-info a {
+      color: #0d47a1;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+      color: #08306b;
+    }
+
+    .contact-info i {
+      min-width: 22px;
+      text-align: center;
+      font-size: 1.3rem;
+    }
+
+    /* Section titles */
+    h2 {
+      color: #0d47a1;
+      border-bottom: 2px solid #0d47a1;
+      padding-bottom: 5px;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    /* Education, Experience, Publications, etc */
+    section {
+      margin-bottom: 40px;
+    }
+
+    section h3 {
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #1a237e;
+    }
+
+    section p, section ul {
+      margin-top: 0;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      padding-left: 20px;
+      color: #444;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    /* Links styling */
+    a {
+      color: #0d47a1;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
 </head>
 <body>
+  <div class="container">
+    <header>
+      <h1>Rokom Perme</h1>
+      <p>Shaping Cities with Efficient &amp; Sustainable Transport Solutions</p>
+    </header>
 
-<div class="container">
-  <header>
-    <h1>Rokom Perme</h1>
-    <p>Shaping Cities with Efficient & Sustainable Transport Solutions</p>
+    <!-- Contact Info -->
     <div class="contact-info" aria-label="Contact Information">
-      <span>📞 +91 9638288519</span>
-      <span>📧 <a href="mailto:RokomPerme@gmail.com">RokomPerme@gmail.com</a></span>
-      <span>📧 <a href="mailto:ce16d030@smail.iitm.ac.in">ce16d030@smail.iitm.ac.in</a></span>
-      <span>🔗 <a href="https://www.linkedin.com/in/rokom-perme" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></span>
-      <span>📍 Chennai, India</span>
+      <span><i class="fas fa-phone"></i> +91 9638288519</span>
+      <span>
+        <i class="fas fa-envelope"></i>
+        <a href="mailto:RokomPerme@gmail.com">RokomPerme@gmail.com</a>
+      </span>
+      <span>
+        <i class="fas fa-envelope"></i>
+        <a href="mailto:ce16d030@smail.iitm.ac.in">ce16d030@smail.iitm.ac.in</a>
+      </span>
+      <span>
+        <i class="fab fa-linkedin"></i>
+        <a href="https://www.linkedin.com/in/rokom-perme" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+      </span>
+      <span><i class="fas fa-map-marker-alt"></i> Chennai, India</span>
     </div>
-  </header>
 
-  <section id="education">
-    <h2>Education</h2>
+    <!-- Education -->
+    <section>
+      <h2>Education</h2>
 
-    <div class="item">
       <h3>Indian Institute of Technology, Madras + Chennai, India</h3>
-      <span class="duration">Ph.D., Transportation Engineering (June 2016 – October 2025)</span>
+      <p><strong>Ph.D., Transportation Engineering</strong> &mdash; June 2016 – October 2025</p>
       <ul>
         <li>Thesis: Sustainable Urban Mobility and Logistics: Life Cycle and Driving Cycle-Informed Strategies for Electrified Public Transit and Freight with Infrastructure Implications.</li>
         <li>Developed optimisation strategies for passenger and freight systems integrating environmental and operational efficiency.</li>
         <li>Applied advanced Life Cycle Analysis (LCA) and Driving Cycle modelling to assess and improve real-world vehicle operations.</li>
         <li>Delivered actionable insights for infrastructure planning and energy-efficient mobility solutions.</li>
       </ul>
-    </div>
 
-    <div class="item">
       <h3>National Institute of Technology, Surat + Surat, India</h3>
-      <span class="duration">M.Tech, Urban Planning (May 2014 – March 2016)</span>
+      <p><strong>M.Tech, Urban Planning</strong> &mdash; May 2014 – March 2016</p>
       <ul>
         <li>Dissertation: Multimodal Logistics Park for Surat City.</li>
         <li>Planned integration of rail, road, port, and industrial corridors for streamlined freight operations.</li>
-        <li>Designed conceptual framework linking Indian Railways, Golden Quadrilateral, Surat Port, Hazira Industrial Area, and Dedicated Freight Corridor.</li>
+        <li>Designed conceptual framework linking Indian Railways, the Golden Quadrilateral, Surat Port, Hazira Industrial Area, and the Dedicated Freight Corridor.</li>
         <li>Proposed sustainable freight solutions to improve regional import/export efficiency.</li>
       </ul>
-    </div>
 
-    <div class="item">
       <h3>Lovely Professional University, Phagwara + Punjab, India</h3>
-      <span class="duration">B.Tech, Civil Engineering (July 2010 – May 2014)</span>
-      <p>Completed foundational and advanced coursework in civil engineering, including traffic and transportation planning.</p>
-    </div>
-  </section>
-
-  <section id="specializations">
-    <h2>Specializations & Skills</h2>
-    <div class="flex-row">
-      <div class="flex-col">
-        <ul class="skills-list">
-          <li>Statistical & Probabilistic Modeling</li>
-          <li>Mathematical Optimizations (VRP, fleet & warehouse location)</li>
-          <li>Traffic Engineering</li>
-          <li>Freight Trip Generation & Attraction Modeling</li>
-          <li>Vehicle Electrification & Infrastructure Locations</li>
-          <li>Modeling Life Cycle Impacts of Vehicles</li>
-        </ul>
-      </div>
-      <div class="flex-col">
-        <ul class="skills-list">
-          <li>Data Visualization & Analysis using Python</li>
-          <li>Data Visualization & Analysis using R</li>
-          <li>LATEX Coding for Documents & Presentations</li>
-          <li>MS Office Applications</li>
-        </ul>
-        <div class="languages" aria-label="Languages">
-          <span>English – Advanced</span>
-          <span>Hindi – Proficient</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="experience">
-    <h2>Experience</h2>
-
-    <div class="item">
-      <h3>Senior Project Officer — IC&SR, IIT Madras, Chennai</h3>
-      <span class="duration">September 2023 – Ongoing (2 years)</span>
+      <p><strong>B.Tech, Civil Engineering</strong> &mdash; July 2010 – May 2014</p>
       <ul>
-        <li>Leading alternative campus mobility solution to reduce personal vehicle usage.</li>
-        <li>Supervising smartphone-based travel demand data collection app with privacy-preserving “virtual monument” method.</li>
-        <li>Formulating adapted Dial-a-Ride Vehicle Routing Problem (VRP) models for dynamic trip demands and optimal charging locations.</li>
-        <li>Implemented routing and optimisation algorithms in Python with geospatial and temporal data integration.</li>
-        <li>Preparing experimental design, data collection protocols, proposals, reports, and stakeholder engagement.</li>
+        <li>Completed foundational and advanced coursework in civil engineering, including traffic and transportation planning.</li>
       </ul>
-    </div>
+    </section>
 
-    <div class="item">
-      <h3>Project Lead — EVOLVE: Electric Vehicle Optimization, IIT Madras</h3>
-      <span class="duration">Ongoing</span>
+    <!-- Skills and Specializations -->
+    <section>
+      <h2>Specializations &amp; Skills</h2>
       <ul>
-        <li>Leading research to optimise urban freight operations for carbon footprint reduction and financial viability.</li>
-        <li>Developed enhanced Electric Vehicle Routing Problem (e-VRP) framework integrating Life Cycle Analysis (LCA) with financial metrics.</li>
-        <li>Designed models for optimal vehicle routing, fleet composition, and charging infrastructure placement.</li>
-        <li>Managing project deliverables, technical documentation, and stakeholder communications.</li>
+        <li>Statistical and probabilistic modeling</li>
+        <li>Mathematical optimizations</li>
+        <li>Traffic engineering</li>
+        <li>Freight trip generation and attraction modeling</li>
+        <li>Vehicle electrification and infrastructure locations (VRP, fleet optimizations, warehouse locations)</li>
+        <li>Modeling the life cycle impacts of vehicles</li>
+        <li>Data visualization and analysis using Python &amp; R</li>
+        <li>LaTeX coding for documents and presentations</li>
+        <li>MS Office applications</li>
       </ul>
-    </div>
+    </section>
 
-    <div class="item">
-      <h3>Project Officer — IC&SR, IIT Madras, Chennai</h3>
-      <span class="duration">August 2021 – August 2023 (2 years)</span>
+    <!-- Experience -->
+    <section>
+      <h2>Experience</h2>
+
+      <h3>Senior Project Officer - IC&SR, IIT Madras + Chennai India</h3>
+      <p><em>September 2023 – Ongoing (2 years)</em></p>
       <ul>
-        <li>Led Tamil Nadu Pollution Control Board funded project to reduce emissions in Chennai’s urban passenger mobility.</li>
-        <li>Estimated current & future tailpipe emissions and conducted Life Cycle Assessment at microscopic and macroscopic scales.</li>
-        <li>Managed project team, reports, and delivered actionable policy recommendations.</li>
+        <li>Leading development of alternative campus mobility solutions to reduce personal vehicle usage.</li>
+        <li>Supervising smartphone travel demand data collection app; introduced privacy-preserving “virtual monument” method.</li>
+        <li>Formulating adapted Dial-a-Ride Vehicle Routing Problem (VRP) model for dynamic trip demands and charging infrastructure optimization.</li>
+        <li>Implementing routing and optimization algorithms in Python integrating geospatial and temporal data.</li>
+        <li>Preparing experimental design, drafting proposals and engaging stakeholders.</li>
       </ul>
-    </div>
 
-    <div class="item">
-      <h3>Other Key Projects</h3>
+      <h3>Project Officer - IC&SR, IIT Madras + Chennai India</h3>
+      <p><em>August 2021 – August 2023 (2 years)</em></p>
       <ul>
-        <li>Zero Accidents Project: Designed driver behaviour analysis framework to reduce MTC bus accidents with multi-stakeholder coordination.</li>
-        <li>Hydrogen Fuel Cell Bus Implementation Plan for Kerala: Life Cycle Assessment of alternative powertrains for greener mobility.</li>
-        <li>Freight Parking Management Plan: Developed frameworks and collected field data to optimize freight vehicle parking.</li>
-        <li>Roadmap Development for Electrification of Freight Vehicles in Chennai: Policy reviews, stakeholder consultations, and report preparations.</li>
+        <li>Led Tamil Nadu Pollution Control Board-funded project to reduce urban passenger mobility emissions.</li>
+        <li>Estimated tailpipe emissions for Chennai’s transportation sector; conducted microscopic and macroscopic Life Cycle Assessment.</li>
+        <li>Managed project team, reports, and delivered policy recommendations.</li>
       </ul>
-    </div>
-  </section>
 
-  <section id="publications">
-    <h2>Publications</h2>
+      <!-- Add more experience if needed -->
+    </section>
 
-    <div class="publication">
-      <p><strong>Mounisai Siddartha Middela, Srinath Mahesh, Surendra Reddy Kancharla, Gitakrishnan Ramadurai, Rokom Perme, Subrahmanya Kiran Sripada, Gayathri Devi (2022).</strong><br />
-      Complete LCA of battery electric and conventional fuel vehicles for freight trips.<br />
-      <em>Transportation Research Part D: Transport and Environment, 110, 103398.</em><br />
-      <a href="https://doi.org/10.1016/j.trd.2022.103398" target="_blank" rel="noopener noreferrer">doi:10.1016/j.trd.2022.103398</a></p>
-    </div>
+    <!-- Publications -->
+    <section>
+      <h2>Publications</h2>
+      <ul>
+        <li>
+          Mounisai Siddartha Middela, Srinath Mahesh, Surendra Reddy Kancharla, Gitakrishnan Ramadurai, <strong>Rokom Perme</strong>, Subrahmanya Kiran Sripada, and Gayathri Devi (2022). <em>Complete LCA of battery electric and conventional fuel vehicles for freight trips.</em> Transportation Research Part D: Transport and Environment, 110, 103398. <a href="https://doi.org/10.1016/j.trd.2022.103398" target="_blank" rel="noopener noreferrer">doi:10.1016/j.trd.2022.103398</a>.
+        </li>
+        <li>
+          <strong>Rokom Perme</strong> and Gitakrishnan Ramadurai (2025). <em>LCA-Based Comparisons of Alternative Powertrains of City Buses Using Real-World Driving Cycle.</em> Under review. Available at SSRN: <a href="https://ssrn.com/abstract=5352246" target="_blank" rel="noopener noreferrer">ssrn.com/abstract=5352246</a>.
+        </li>
+      </ul>
+    </section>
 
-    <div class="publication">
-      <p><strong>Rokom Perme and Gitakrishnan Ramadurai (2025).</strong><br />
-      LCA-Based Comparisons of Alternative Powertrains of City Buses Using Real-World Driving Cycle.<br />
-      <em>Under review. Available at SSRN:</em> <a href="https://ssrn.com/abstract=5352246" target="_blank" rel="noopener noreferrer">ssrn.com/abstract=5352246</a><br />
-      <a href="https://doi.org/10.2139/ssrn.5352246" target="_blank" rel="noopener noreferrer">doi:10.2139/ssrn.5352246</a></p>
-    </div>
-  </section>
-
-  <section id="conferences">
-    <h2>Conferences & Presentations</h2>
-    <p><strong>R. Perme (2021).</strong> Simulation-based assessment of dedicated freight parking slots on travel time and traffic emissions in a commercial street.<br />
-    Presented at the 4th VREF Conference on Urban Freight, Volvo Research and Educational Foundations (VREF), Gothenburg, Sweden (Online), March 2021.<br />
-    (Conference presentation; listed in agenda, not published in proceedings.)</p>
-  </section>
-
-  <footer>
-    <h2>Referees</h2>
-
-    <div class="referee">
-      <p><strong>Prof. Gitakrishnan Ramadurai</strong><br />
-      Indian Institute of Technology Madras<br />
-      6th Floor, Data Science and AI, NAC 2, Chennai, Tamil Nadu<br />
-      <a href="mailto:gitakrishnan@dsai.iitm.ac.in">gitakrishnan@dsai.iitm.ac.in</a></p>
-    </div>
-
-    <div class="referee">
-      <p><strong>Prof. Lelitha Devi Vanajakshi</strong><br />
-      Indian Institute of Technology Madras<br />
-      Building Science Block, Civil Engineering Department, Chennai, Tamil Nadu<br />
-      <a href="mailto:lelitha@iitm.ac.in">lelitha@iitm.ac.in</a></p>
-    </div>
-  </footer>
-</div>
-
+  </div>
 </body>
 </html>
